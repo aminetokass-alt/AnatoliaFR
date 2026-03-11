@@ -1,0 +1,123 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inscription Shooting - Anatolia</title>
+<style>
+
+*{
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:linear-gradient(135deg,#ff4d6d,#5f27cd,#00d2ff);
+background-size:400% 400%;
+animation:gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:15px;
+width:350px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+text-align:center;
+margin-bottom:25px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+label{
+font-size:14px;
+font-weight:bold;
+}
+
+input{
+padding:10px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:14px;
+}
+
+input:focus{
+outline:none;
+border-color:#5f27cd;
+}
+
+button{
+margin-top:10px;
+padding:12px;
+border:none;
+border-radius:8px;
+background:#ff4d6d;
+color:white;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#e63950;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📸 Shooting Anatolia</h1>
+
+<form>
+
+<label>🧑 Nom</label>
+<input type="text" placeholder="Ton nom" required>
+
+<label>👤 Prénom</label>
+<input type="text" placeholder="Ton prénom" required>
+
+<label>🎂 Date de naissance</label>
+<input type="date" required>
+
+<label>📧 Email</label>
+<input type="email" placeholder="ton@email.com" required>
+
+<label>🔒 Mot de passe</label>
+<input type="password" placeholder="Mot de passe" required>
+
+<label>📱 Instagram ou TikTok</label>
+<input type="text" placeholder="@toncompte">
+
+<button type="submit">✨ S'inscrire</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
+
